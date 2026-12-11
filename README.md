@@ -81,6 +81,10 @@ The project compares baseline classification and robustness experiments in an Io
 
 Experimental results are documented in the saved notebook outputs.
 
+![Combined accuracy comparison: RF 96.33% to 0.00%; SVM 73.33% to 15.33%](assets/mauve-combined-results.svg)
+
+*Source: saved outputs in the Random Forest and SVM combined experiment notebooks.*
+
 <a name="reproducibility-and-scope"></a>
 
 ![Reproducibility and Scope](assets/soft-mauve-reproducibility-and-scope.svg)
