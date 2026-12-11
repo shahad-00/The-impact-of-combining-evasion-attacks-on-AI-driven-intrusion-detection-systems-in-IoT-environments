@@ -1,45 +1,67 @@
-![Cyber Laser — Graduation Project II](assets/emerald-research.svg)
+![Animated cyber laser banner](assets/emerald-research.svg)
 
 # The Impact of Combining Evasion Attacks on AI-Driven Intrusion Detection Systems in IoT Environments
 
-**Graduation Project II** · AI robustness · IoT security
+![Research](https://img.shields.io/badge/Graduation_Project_II-684580?style=for-the-badge) ![Python](https://img.shields.io/badge/Python-684580?style=for-the-badge&logo=python&logoColor=white) ![Notebooks](https://img.shields.io/badge/13_Notebooks-684580?style=for-the-badge&logo=jupyter&logoColor=white)
 
-[Overview](#overview) · [Structure](#repository-structure) · [Notebooks](#notebook-index) · [Environment](#environment-and-requirements) · [Evaluation](#methodology-and-evaluation) · [Results](#experimental-results)
+**Contents:** [Overview](#project-overview) · [Workflow](#project-workflow) · [Structure](#repository-structure) · [Notebooks](#notebook-index) · [Requirements](#environment-and-requirements) · [Evaluation](#methodology-and-evaluation) · [Results](#experimental-results)
 
-## Overview
+## Project Overview
 
-This graduation project evaluates the robustness of AI-driven intrusion detection systems in IoT environments.
+This graduation project studies the robustness of AI-driven intrusion detection systems in IoT environments.
+
+## Project Workflow
+
+| 🗂️ Data preparation | 🧠 Baseline models | 🔬 Individual experiments | 📊 Combined evaluation |
+| --- | --- | --- | --- |
+| Dataset preparation | Classification | Robustness research | Results comparison |
 
 ## Repository Structure
 
-| Research stage | Focus |
-|---|---|
-| 01 | Data preparation |
-| 02 | Baseline models |
-| 03 | Individual experiments |
-| 04 | Combined experiments |
+| Stage | Contents |
+| --- | --- |
+| 🗂️ 01 | Data preparation |
+| 🧠 02 | Baseline classification |
+| 🔬 03 | Individual experiments |
+| 📊 04 | Combined experiments |
+
+The original notebooks remain in the repository root.
 
 ## Notebook Index
 
-### 01 / Data Preparation
+### 🗂️ Data Preparation
 
-![Data Preprocessing](https://img.shields.io/badge/Data_Preprocessing-38234F?style=for-the-badge&logo=jupyter&logoColor=E9D5FF)
+[![prep notebook](assets/mauve-prep.svg)](Copy_of_GP2_rebuild_sample.ipynb)
 
-### 02 / Baseline Models
+### 🧠 Baseline Models
 
-![Logistic Regression](https://img.shields.io/badge/Logistic_Regression-38234F?style=for-the-badge&logo=jupyter&logoColor=E9D5FF) ![Naive Bayes](https://img.shields.io/badge/Naive_Bayes-38234F?style=for-the-badge&logo=jupyter&logoColor=E9D5FF)
+[![lr notebook](assets/mauve-lr.svg)](Copy_of_GP2_model_LR.ipynb) [![nb notebook](assets/mauve-nb.svg)](Copy_of_GP2_model_NB.ipynb)
 
-### 03 / Individual Experiments
+### 🔬 Experiment Matrix
 
-![FGSM](https://img.shields.io/badge/FGSM-38234F?style=for-the-badge&logo=jupyter&logoColor=E9D5FF) ![MIM](https://img.shields.io/badge/MIM-38234F?style=for-the-badge&logo=jupyter&logoColor=E9D5FF) ![JSMA](https://img.shields.io/badge/JSMA-38234F?style=for-the-badge&logo=jupyter&logoColor=E9D5FF) ![HopSkipJump](https://img.shields.io/badge/HopSkipJump-38234F?style=for-the-badge&logo=jupyter&logoColor=E9D5FF) ![ZOO](https://img.shields.io/badge/ZOO-38234F?style=for-the-badge&logo=jupyter&logoColor=E9D5FF)
+| Experiment | 🌲 Random Forest | 🧠 SVM |
+| --- | --- | --- |
+| FGSM | [![rf notebook](assets/mauve-rf.svg)](Copy_of_GP2_FGSM_RF_union.ipynb) | [![svm notebook](assets/mauve-svm.svg)](Copy_of_GP2_FGSM_SVM_union.ipynb) |
+| MIM | [![rf notebook](assets/mauve-rf.svg)](Copy_of_GP2_attack_MIM_RF.ipynb) | [![svm notebook](assets/mauve-svm.svg)](Copy_of_GP2_attack_MIM_SVM.ipynb) |
+| JSMA | [![rf notebook](assets/mauve-rf.svg)](Copy_of_GP2_attack_JSMA_RF.ipynb) | [![svm notebook](assets/mauve-svm.svg)](Copy_of_GP2_attack_JSMA_SVM.ipynb) |
+| HopSkipJump | [![rf notebook](assets/mauve-rf.svg)](Copy_of_GP2_model_RF_HopSkipJump.ipynb) | [![svm notebook](assets/mauve-svm.svg)](Copy_of_GP2_HopSkip_SVM_union.ipynb) |
+| ZOO | Not present | [![svm notebook](assets/mauve-svm.svg)](Copy_of_GP2_ZOO_SVM_union.ipynb) |
 
-### 04 / Combined Experiments
+### 📊 Combined Experiments
 
-![Random Forest](https://img.shields.io/badge/Random_Forest-38234F?style=for-the-badge&logo=jupyter&logoColor=E9D5FF) ![SVM](https://img.shields.io/badge/SVM-38234F?style=for-the-badge&logo=jupyter&logoColor=E9D5FF)
+[![union-rf notebook](assets/mauve-union-rf.svg)](GP2_RF_combined_union.ipynb) [![union-svm notebook](assets/mauve-union-svm.svg)](GP2_SVM_combined_union.ipynb)
 
 ## Environment and Requirements
 
-Library versions will be documented from the project materials.
+The research uses Python and Jupyter notebooks. Refer to the project materials for exact dependency versions.
+
+## Running the Baseline
+
+The baseline notebooks document the classification stage and provide context for the research evaluation.
+
+## Running the Attack Experiments
+
+The experiment matrix above indexes the archived research notebooks by experiment and model. It is provided for academic documentation.
 
 ## Methodology and Evaluation
 
@@ -48,3 +70,10 @@ The project compares baseline classification and robustness experiments in an Io
 ## Experimental Results
 
 Refer to the saved notebook outputs. A consolidated results summary is pending verification.
+
+## Reproducibility and Scope
+
+The original notebook contents and saved outputs are preserved. Only files currently present in this repository are linked.
+
+---
+**Graduation Project II · AI Robustness · IoT Security**
