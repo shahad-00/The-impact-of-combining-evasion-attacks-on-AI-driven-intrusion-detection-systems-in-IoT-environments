@@ -12,9 +12,7 @@ This graduation project studies the robustness of AI-driven intrusion detection 
 
 ## Project Workflow
 
-| 🗂️ Data preparation | 🧠 Baseline models | 🔬 Individual experiments | 📊 Combined evaluation |
-| --- | --- | --- | --- |
-| Dataset preparation | Classification | Robustness research | Results comparison |
+![Animated workflow: Data preparation → Baseline models → Individual experiments → Combined evaluation](assets/mauve-cyber-snake-workflow.svg)
 
 ## Repository Structure
 
