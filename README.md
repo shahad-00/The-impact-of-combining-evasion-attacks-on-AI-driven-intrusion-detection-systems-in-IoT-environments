@@ -51,29 +51,42 @@ The original notebooks remain in the repository root.
 
 [![union-rf notebook](assets/mauve-union-rf.svg)](GP2_RF_combined_union.ipynb) [![union-svm notebook](assets/mauve-union-svm.svg)](GP2_SVM_combined_union.ipynb)
 
-## Environment and Requirements
+<a name="environment-and-requirements"></a>
+
+![Environment and Requirements](assets/soft-mauve-environment-and-requirements.svg)
 
 The research uses Python and Jupyter notebooks. Refer to the project materials for exact dependency versions.
 
-## Running the Baseline
+<a name="running-the-baseline"></a>
+
+![Running the Baseline](assets/soft-mauve-running-the-baseline.svg)
 
 The baseline notebooks document the classification stage and provide context for the research evaluation.
 
-## Running the Attack Experiments
+<a name="running-the-attack-experiments"></a>
+
+![Running the Attack Experiments](assets/soft-mauve-running-the-attack-experiments.svg)
 
 The experiment matrix above indexes the archived research notebooks by experiment and model. It is provided for academic documentation.
 
-## Methodology and Evaluation
+<a name="methodology-and-evaluation"></a>
+
+![Methodology and Evaluation](assets/soft-mauve-methodology-and-evaluation.svg)
 
 The project compares baseline classification and robustness experiments in an IoT research setting.
 
-## Experimental Results
+![Accuracy](https://img.shields.io/badge/Accuracy-684580?style=flat) ![Precision](https://img.shields.io/badge/Precision-684580?style=flat) ![Recall](https://img.shields.io/badge/Recall-684580?style=flat) ![F1-score](https://img.shields.io/badge/F1-score-684580?style=flat)
 
-Refer to the saved notebook outputs. A consolidated results summary is pending verification.
+<a name="experimental-results"></a>
 
-## Reproducibility and Scope
+![Experimental Results](assets/soft-mauve-experimental-results.svg)
+
+Experimental results are documented in the saved notebook outputs.
+
+<a name="reproducibility-and-scope"></a>
+
+![Reproducibility and Scope](assets/soft-mauve-reproducibility-and-scope.svg)
 
 The original notebook contents and saved outputs are preserved. Only files currently present in this repository are linked.
 
----
-**Graduation Project II · AI Robustness · IoT Security**
+![Graduation Project II · AI Robustness · IoT Security](assets/soft-mauve-footer.svg)
