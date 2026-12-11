@@ -1,7 +1,5 @@
 ![Animated cyber laser banner](assets/emerald-research.svg)
 
-# The Impact of Combining Evasion Attacks on AI-Driven Intrusion Detection Systems in IoT Environments
-
 ![Research](https://img.shields.io/badge/Graduation_Project_II-684580?style=for-the-badge) ![Python](https://img.shields.io/badge/Python-684580?style=for-the-badge&logo=python&logoColor=white) ![Notebooks](https://img.shields.io/badge/13_Notebooks-684580?style=for-the-badge&logo=jupyter&logoColor=white)
 
 **Contents:** [Overview](#project-overview) · [Workflow](#project-workflow) · [Structure](#repository-structure) · [Notebooks](#notebook-index) · [Requirements](#environment-and-requirements) · [Evaluation](#methodology-and-evaluation) · [Results](#experimental-results)
