@@ -14,7 +14,7 @@ This graduation project studies the robustness of AI-driven intrusion detection 
 
 ## Repository Structure
 
-![Repository structure: Data preparation, Baseline classification, Individual experiments, Combined experiments](assets/soft-mauve-repository-structure.svg)
+![Repository structure: Data preparation, Baseline classification, Individual experiments, Combined experiments](assets/mauve-repository-structure-v3.svg)
 
 The original notebooks remain in the repository root.
 
