@@ -1,10 +1,10 @@
 ![The Impact of Combining Evasion Attacks on AI-Driven Intrusion Detection Systems in IoT Environments](assets/emerald-research.svg)
 
-![Graduation Project II](https://img.shields.io/badge/Graduation_Project_II-684580?style=for-the-badge) ![Python](https://img.shields.io/badge/Python-684580?style=for-the-badge&logo=python&logoColor=white) ![Google Colab](https://img.shields.io/badge/Google_Colab-684580?style=for-the-badge&logo=googlecolab&logoColor=white) ![15 Notebooks](https://img.shields.io/badge/15_Notebooks-684580?style=for-the-badge&logo=jupyter&logoColor=white)
+![Graduation Project II](https://img.shields.io/badge/Graduation_Project_II-684580?style=for-the-badge) ![Python](https://img.shields.io/badge/Python-684580?style=for-the-badge&logo=python&logoColor=white) ![Google Colab](https://img.shields.io/badge/Google_Colab-684580?style=for-the-badge&logo=googlecolab&logoColor=white) ![18 Notebooks](https://img.shields.io/badge/18_Notebooks-684580?style=for-the-badge&logo=jupyter&logoColor=white)
 
-![Dataset](https://img.shields.io/badge/Dataset-CIC_IIoT_2025-684580?style=flat) ![Models](https://img.shields.io/badge/Models-RF_·_SVM_·_LR_·_NB-684580?style=flat) ![Attacks](https://img.shields.io/badge/Attacks-FGSM_·_MIM_·_JSMA_·_HopSkipJump_·_ZOO-684580?style=flat)
+![Dataset](https://img.shields.io/badge/Dataset-CIC_IIoT_2025-684580?style=flat) ![Models](https://img.shields.io/badge/Models-RF_·_DT_·_SVM_·_LR_·_NB-684580?style=flat) ![Attacks](https://img.shields.io/badge/Attacks-FGSM_·_MIM_·_JSMA_·_HopSkipJump_·_ZOO-684580?style=flat)
 
-**Contents:** [Overview](#project-overview) · [Dataset](#dataset) · [Workflow](#project-workflow) · [Structure](#repository-structure) · [Notebooks](#notebook-index) · [Requirements](#environment-and-requirements) · [How to Run](#running-the-baseline) · [Methodology](#methodology-and-evaluation) · [Results](#experimental-results) · [Reproducibility](#reproducibility-and-scope) · [Citation](#citation)
+**Contents:** [Overview](#project-overview) · [Dataset](#dataset) · [Workflow](#project-workflow) · [Structure](#repository-structure) · [Notebooks](#notebook-index) · [Requirements](#environment-and-requirements) · [How to Run](#running-the-baseline) · [Why RF & SVM](#why-rf-and-svm) · [Methodology](#methodology-and-evaluation) · [Results](#experimental-results) · [Reproducibility](#reproducibility-and-scope) · [Citation](#citation)
 
 <a name="project-overview"></a>
 
@@ -50,6 +50,9 @@ DataSense is a realistic Industrial IoT benchmark collected from a testbed of 40
 ├── 01_Data_Preparation/
 │   └── GP2_rebuild_sample.ipynb        # clean, sample (5%) and split (70/30) the dataset
 ├── 02_Baseline_Models/
+│   ├── GP2_model_RF.ipynb              # Random Forest baseline
+│   ├── GP2_model_DT.ipynb              # Decision Tree baseline
+│   ├── GP2_model_SVM.ipynb             # Support Vector Machine (RBF) baseline
 │   ├── GP2_model_LR.ipynb              # Logistic Regression baseline
 │   └── GP2_model_NB.ipynb              # Gaussian Naive Bayes baseline
 ├── 03_Individual_Attacks/
@@ -74,9 +77,9 @@ Rebuilds the 5% stratified sample from the original zip files, verifies it with 
 
 ### 🧠 Baseline Models
 
-[![lr notebook](assets/mauve-lr.svg)](02_Baseline_Models/GP2_model_LR.ipynb) [![nb notebook](assets/mauve-nb.svg)](02_Baseline_Models/GP2_model_NB.ipynb)
+[![rf notebook](assets/mauve-rf-baseline.svg)](02_Baseline_Models/GP2_model_RF.ipynb) [![dt notebook](assets/mauve-dt.svg)](02_Baseline_Models/GP2_model_DT.ipynb) [![svm notebook](assets/mauve-svm-baseline.svg)](02_Baseline_Models/GP2_model_SVM.ipynb) [![lr notebook](assets/mauve-lr.svg)](02_Baseline_Models/GP2_model_LR.ipynb) [![nb notebook](assets/mauve-nb.svg)](02_Baseline_Models/GP2_model_NB.ipynb)
 
-The Random Forest and SVM baselines are trained at the start of their attack notebooks (FGSM and HopSkipJump) and saved for the other attacks.
+Five classifiers are trained on the same split. Random Forest and SVM are then used as the attack targets (see [why](#why-rf-and-svm)).
 
 ### 🔬 Experiment Matrix
 
@@ -122,9 +125,18 @@ pip install pandas numpy scikit-learn tensorflow adversarial-robustness-toolbox 
 
 ![Running the Attack Experiments](assets/soft-mauve-running-the-attack-experiments.svg)
 
-1. Run the RF and SVM FGSM / HopSkipJump notebooks first, since they train and save the baseline model.
+1. Run the RF and SVM baseline notebooks first. They save the trained model that the attack notebooks load.
 2. Run the remaining attack notebooks for each model. Each saves its per-record predictions.
 3. Run the two notebooks in `04_Combined_Attacks/` to build the combined (union) result.
+
+<a name="why-rf-and-svm"></a>
+
+### Why Random Forest and SVM?
+
+All five baselines were trained on the same split, then two were chosen as attack targets:
+
+- **Random Forest** is the strongest baseline (94.55% test accuracy). Attacking the best detector shows how much a well-performing IDS can lose. Decision Tree scored almost the same (94.37%), but it belongs to the same tree family, so attacking it would add little new information.
+- **SVM (RBF kernel)** is the strongest model from a different family (72.09%, ahead of Logistic Regression at 65.32% and Naive Bayes at 32.35%). It separates classes with a kernel margin instead of tree splits, so comparing it with Random Forest shows how the model type affects robustness.
 
 <a name="methodology-and-evaluation"></a>
 
@@ -153,6 +165,7 @@ Every attack is evaluated on the same fixed subset of **300 test records**. Repo
 | --- | --- | --- | --- | --- |
 | Random Forest | 94.55% | 94.50% | 94.55% | 94.47% |
 | SVM (RBF) | 72.09% | 64.79% | 72.09% | 63.23% |
+| Decision Tree | 94.37% | 94.34% | 94.37% | 94.30% |
 | Logistic Regression | 65.32% | 61.83% | 65.32% | 56.72% |
 | Naive Bayes | 32.35% | 59.99% | 32.35% | 36.36% |
 
