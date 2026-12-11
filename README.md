@@ -1,4 +1,4 @@
-![Emerald Intelligence — Graduation Project II](assets/emerald-research.svg)
+![Cyber Laser — Graduation Project II](assets/emerald-research.svg)
 
 # The Impact of Combining Evasion Attacks on AI-Driven Intrusion Detection Systems in IoT Environments
 
@@ -21,25 +21,21 @@ This graduation project evaluates the robustness of AI-driven intrusion detectio
 
 ## Notebook Index
 
-### Data preparation and baseline models
+### 01 / Data Preparation
 
-- [Data preparation](Copy_of_GP2_rebuild_sample.ipynb)
-- [Logistic Regression](Copy_of_GP2_model_LR.ipynb)
-- [Naive Bayes](Copy_of_GP2_model_NB.ipynb)
+![Data Preprocessing](https://img.shields.io/badge/Data_Preprocessing-38234F?style=for-the-badge&logo=jupyter&logoColor=E9D5FF)
 
-### Individual experiments
+### 02 / Baseline Models
 
-| Experiment | Model |
-|---|---|
-| FGSM | RF / SVM |
-| MIM | RF / SVM |
-| JSMA | RF / SVM |
-| HopSkipJump | RF / SVM |
-| ZOO | SVM |
+![Logistic Regression](https://img.shields.io/badge/Logistic_Regression-38234F?style=for-the-badge&logo=jupyter&logoColor=E9D5FF) ![Naive Bayes](https://img.shields.io/badge/Naive_Bayes-38234F?style=for-the-badge&logo=jupyter&logoColor=E9D5FF)
 
-### Combined experiments
+### 03 / Individual Experiments
 
-[![RF notebook](https://img.shields.io/badge/Random_Forest-Notebook-087F5B?style=for-the-badge)](GP2_RF_combined_union.ipynb) [![SVM notebook](https://img.shields.io/badge/SVM-Notebook-087F5B?style=for-the-badge)](GP2_SVM_combined_union.ipynb)
+![FGSM](https://img.shields.io/badge/FGSM-38234F?style=for-the-badge&logo=jupyter&logoColor=E9D5FF) ![MIM](https://img.shields.io/badge/MIM-38234F?style=for-the-badge&logo=jupyter&logoColor=E9D5FF) ![JSMA](https://img.shields.io/badge/JSMA-38234F?style=for-the-badge&logo=jupyter&logoColor=E9D5FF) ![HopSkipJump](https://img.shields.io/badge/HopSkipJump-38234F?style=for-the-badge&logo=jupyter&logoColor=E9D5FF) ![ZOO](https://img.shields.io/badge/ZOO-38234F?style=for-the-badge&logo=jupyter&logoColor=E9D5FF)
+
+### 04 / Combined Experiments
+
+![Random Forest](https://img.shields.io/badge/Random_Forest-38234F?style=for-the-badge&logo=jupyter&logoColor=E9D5FF) ![SVM](https://img.shields.io/badge/SVM-38234F?style=for-the-badge&logo=jupyter&logoColor=E9D5FF)
 
 ## Environment and Requirements
 
