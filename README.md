@@ -14,12 +14,7 @@ This graduation project studies the robustness of AI-driven intrusion detection 
 
 ## Repository Structure
 
-| Stage | Contents |
-| --- | --- |
-| 🗂️ 01 | Data preparation |
-| 🧠 02 | Baseline classification |
-| 🔬 03 | Individual experiments |
-| 📊 04 | Combined experiments |
+![Repository structure: Data preparation, Baseline classification, Individual experiments, Combined experiments](assets/soft-mauve-repository-structure.svg)
 
 The original notebooks remain in the repository root.
 
