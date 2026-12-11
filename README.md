@@ -1,6 +1,6 @@
 ![The Impact of Combining Evasion Attacks on AI-Driven Intrusion Detection Systems in IoT Environments](assets/emerald-research.svg)
 
-![Graduation Project II](https://img.shields.io/badge/Graduation_Project_II-684580?style=for-the-badge) ![Python](https://img.shields.io/badge/Python-684580?style=for-the-badge&logo=python&logoColor=white) ![Google Colab](https://img.shields.io/badge/Google_Colab-684580?style=for-the-badge&logo=googlecolab&logoColor=white) ![14 Notebooks](https://img.shields.io/badge/14_Notebooks-684580?style=for-the-badge&logo=jupyter&logoColor=white)
+![Graduation Project II](https://img.shields.io/badge/Graduation_Project_II-684580?style=for-the-badge) ![Python](https://img.shields.io/badge/Python-684580?style=for-the-badge&logo=python&logoColor=white) ![Google Colab](https://img.shields.io/badge/Google_Colab-684580?style=for-the-badge&logo=googlecolab&logoColor=white) ![15 Notebooks](https://img.shields.io/badge/15_Notebooks-684580?style=for-the-badge&logo=jupyter&logoColor=white)
 
 ![Dataset](https://img.shields.io/badge/Dataset-CIC_IIoT_2025-684580?style=flat) ![Models](https://img.shields.io/badge/Models-RF_·_SVM_·_LR_·_NB-684580?style=flat) ![Attacks](https://img.shields.io/badge/Attacks-FGSM_·_MIM_·_JSMA_·_HopSkipJump_·_ZOO-684580?style=flat)
 
@@ -53,7 +53,7 @@ DataSense is a realistic Industrial IoT benchmark collected from a testbed of 40
 │   ├── GP2_model_LR.ipynb              # Logistic Regression baseline
 │   └── GP2_model_NB.ipynb              # Gaussian Naive Bayes baseline
 ├── 03_Individual_Attacks/
-│   ├── Random_Forest/                  # RF baseline + FGSM, MIM, JSMA, HopSkipJump
+│   ├── Random_Forest/                  # RF baseline + FGSM, MIM, JSMA, HopSkipJump, ZOO
 │   └── SVM/                            # SVM baseline + FGSM, MIM, JSMA, HopSkipJump, ZOO
 ├── 04_Combined_Attacks/
 │   ├── GP2_RF_combined_union.ipynb     # union of the five attacks on RF
@@ -86,7 +86,7 @@ The Random Forest and SVM baselines are trained at the start of their attack not
 | MIM | [![rf notebook](assets/mauve-rf.svg)](03_Individual_Attacks/Random_Forest/GP2_RF_MIM.ipynb) | [![svm notebook](assets/mauve-svm.svg)](03_Individual_Attacks/SVM/GP2_SVM_MIM.ipynb) |
 | JSMA | [![rf notebook](assets/mauve-rf.svg)](03_Individual_Attacks/Random_Forest/GP2_RF_JSMA.ipynb) | [![svm notebook](assets/mauve-svm.svg)](03_Individual_Attacks/SVM/GP2_SVM_JSMA.ipynb) |
 | HopSkipJump | [![rf notebook](assets/mauve-rf.svg)](03_Individual_Attacks/Random_Forest/GP2_RF_HopSkipJump.ipynb) | [![svm notebook](assets/mauve-svm.svg)](03_Individual_Attacks/SVM/GP2_SVM_HopSkipJump.ipynb) |
-| ZOO | Result used in the combined notebook (notebook not uploaded) | [![svm notebook](assets/mauve-svm.svg)](03_Individual_Attacks/SVM/GP2_SVM_ZOO.ipynb) |
+| ZOO | [![rf notebook](assets/mauve-rf.svg)](03_Individual_Attacks/Random_Forest/GP2_RF_ZOO.ipynb) | [![svm notebook](assets/mauve-svm.svg)](03_Individual_Attacks/SVM/GP2_SVM_ZOO.ipynb) |
 
 ### 📊 Combined Experiments
 
