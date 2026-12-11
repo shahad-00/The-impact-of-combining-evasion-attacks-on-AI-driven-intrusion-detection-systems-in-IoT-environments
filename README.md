@@ -43,8 +43,6 @@ DataSense is a realistic Industrial IoT benchmark collected from a testbed of 40
 
 ![Repository Structure](assets/soft-mauve-repository-structure.svg)
 
-![Repository structure: Data preparation, Baseline classification, Individual experiments, Combined experiments](assets/mauve-repository-structure-v3.svg)
-
 ```text
 .
 ├── 01_Data_Preparation/
